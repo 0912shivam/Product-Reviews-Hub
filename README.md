@@ -171,7 +171,7 @@ npm run build
 # Output: dist/ folder
 ```
 
-Deploy to Vercel, Netlify, or any static hosting services.
+Deploy to Vercel, Netlify, or any static hosting service.
 
 ---
 
